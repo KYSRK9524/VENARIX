@@ -1,0 +1,1241 @@
+
+/* ==========================================
+   VENARIX AI - DASHBOARD BASE
+========================================== */
+
+.dashboard-page {
+  min-height: 100vh;
+  color: #ffffff;
+  background:
+    radial-gradient(
+      circle at 10% 15%,
+      rgba(0, 125, 255, 0.18),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 90% 80%,
+      rgba(130, 50, 255, 0.14),
+      transparent 32%
+    ),
+    #07142c;
+  font-family: inherit;
+}
+
+
+/* ==========================================
+   HEADER AND NAVIGATION
+========================================== */
+
+.dashboard-header {
+  min-height: 82px;
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid rgba(70, 130, 210, 0.3);
+  background: rgba(8, 24, 52, 0.88);
+}
+
+.dashboard-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dashboard-brand-symbol {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #08baff, #8138ff);
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.dashboard-brand h1 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.dashboard-brand h1 span {
+  color: #14bbff;
+}
+
+.dashboard-brand small {
+  color: #a5b9d8;
+  font-size: 11px;
+}
+
+.dashboard-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.dashboard-nav a,
+.dashboard-logout {
+  color: #b9c9e4;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.dashboard-nav a:hover {
+  color: #16c0ff;
+}
+
+.dashboard-nav .dashboard-nav-active {
+  color: #18c0ff;
+}
+
+.dashboard-logout {
+  padding: 10px 18px;
+  border: 1px solid #3b5885;
+  border-radius: 9px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.dashboard-logout:hover {
+  border-color: #19baff;
+  color: #19baff;
+}
+
+
+/* ==========================================
+   DASHBOARD CONTENT
+========================================== */
+
+.dashboard-content {
+  width: 90%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 55px 0;
+}
+
+.dashboard-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 38px;
+}
+
+.dashboard-eyebrow,
+.dashboard-section-label {
+  color: #17baff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.dashboard-welcome h2 {
+  margin: 15px 0 12px;
+  font-size: clamp(27px, 4vw, 39px);
+}
+
+.dashboard-welcome h2 span {
+  color: #20baff;
+}
+
+.dashboard-welcome p,
+.dashboard-section-heading p {
+  color: #a9bad5;
+  line-height: 1.7;
+}
+
+.dashboard-user-avatar {
+  width: 70px;
+  height: 70px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #08baff, #803cff);
+  font-size: 30px;
+  font-weight: 700;
+}
+
+
+/* ==========================================
+   PROFILE
+========================================== */
+
+.dashboard-profile,
+.dashboard-card,
+.dashboard-security {
+  border: 1px solid rgba(68, 115, 180, 0.55);
+  border-radius: 16px;
+  background: rgba(17, 39, 75, 0.72);
+}
+
+.dashboard-profile {
+  padding: 26px;
+}
+
+.dashboard-profile h3,
+.dashboard-section-heading h3 {
+  margin: 10px 0 20px;
+  font-size: 22px;
+}
+
+.dashboard-profile-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.dashboard-profile-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.dashboard-profile-details small {
+  color: #91a9cc;
+}
+
+.dashboard-profile-details strong {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-active-status {
+  color: #4ade80;
+}
+
+
+/* ==========================================
+   AI CAREER TOOLS
+========================================== */
+
+.dashboard-workspace {
+  margin-top: 48px;
+}
+
+.dashboard-section-heading {
+  margin-bottom: 24px;
+}
+
+.dashboard-section-heading h3 {
+  margin-bottom: 8px;
+}
+
+.dashboard-section-heading p {
+  margin: 0;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.dashboard-card {
+  min-height: 205px;
+  padding: 24px;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  border-color: #13baff;
+}
+
+.dashboard-card-icon {
+  color: #19c0ff;
+  font-size: 32px;
+}
+
+.dashboard-card h4 {
+  margin: 16px 0 10px;
+  font-size: 17px;
+}
+
+.dashboard-card p {
+  min-height: 65px;
+  color: #a9bad5;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.dashboard-coming-soon,
+.dashboard-feature-status {
+  display: inline-block;
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-size: 11px;
+}
+
+.dashboard-coming-soon {
+  color: #b6c9e5;
+  border: 1px solid #405d88;
+}
+
+.dashboard-feature-status {
+  color: #83e7b0;
+  font-weight: 700;
+  border: 1px solid rgba(74, 222, 128, 0.45);
+}
+
+
+/* ==========================================
+   RESUME UPLOAD
+========================================== */
+
+.dashboard-upload-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.dashboard-upload-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.dashboard-file-label,
+.dashboard-form-label {
+  color: #d7eaff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.dashboard-file-input {
+  width: 100%;
+  min-width: 0;
+  color: #dceaff;
+  font-size: 12px;
+}
+
+.dashboard-file-input::file-selector-button {
+  margin-right: 8px;
+  padding: 8px 10px;
+  border: 1px solid #42668f;
+  border-radius: 7px;
+  background: #142f56;
+  color: #e5f3ff;
+  cursor: pointer;
+}
+
+.dashboard-file-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.dashboard-selected-file {
+  overflow-wrap: anywhere;
+  color: #9fc8eb;
+  font-size: 11px;
+}
+
+.dashboard-upload-button {
+  width: 100%;
+  padding: 11px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: linear-gradient(105deg, #078fd8, #7044e8);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.dashboard-upload-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.dashboard-upload-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dashboard-upload-error {
+  margin: 12px 0 0;
+  color: #ff9b9b;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+
+/* ==========================================
+   JOB MATCHING INPUT PANEL
+========================================== */
+
+.dashboard-matching-panel {
+  margin-top: 42px;
+  padding: 28px;
+  border: 1px solid rgba(68, 115, 180, 0.65);
+  border-radius: 18px;
+  background: rgba(17, 39, 75, 0.78);
+}
+
+.dashboard-matching-panel .dashboard-section-heading {
+  margin-bottom: 26px;
+}
+
+.dashboard-matching-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dashboard-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dashboard-match-file-input {
+  max-width: 520px;
+  font-size: 13px;
+}
+
+.dashboard-field-hint {
+  color: #91a9cc;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.dashboard-job-description-input {
+  width: 100%;
+  min-height: 220px;
+  padding: 16px;
+  resize: vertical;
+  border: 1px solid #3e628f;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(5, 20, 43, 0.78);
+  color: #e4f0ff;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.7;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dashboard-job-description-input::placeholder {
+  color: #7f9abb;
+}
+
+.dashboard-job-description-input:focus {
+  border-color: #19baff;
+  box-shadow: 0 0 0 3px rgba(25, 186, 255, 0.12);
+}
+
+.dashboard-job-description-input:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.dashboard-character-count {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #91a9cc;
+  font-size: 11px;
+}
+
+.dashboard-match-button {
+  max-width: 350px;
+  padding: 14px 18px;
+  font-size: 14px;
+}
+
+.dashboard-match-progress {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #a9c6e5;
+  font-size: 13px;
+}
+
+.dashboard-match-progress .dashboard-loader {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  margin: 0;
+}
+
+
+/* ==========================================
+   RESULT SECTION HEADINGS
+========================================== */
+
+.dashboard-analysis,
+.dashboard-match-results {
+  margin-top: 42px;
+}
+
+.dashboard-analysis-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.dashboard-analysis-heading h3 {
+  margin: 10px 0 7px;
+  font-size: 24px;
+}
+
+.dashboard-analysis-heading p {
+  margin: 0;
+  color: #a9bad5;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-analysis-status {
+  display: inline-block;
+  color: #83e7b0;
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px solid rgba(74, 222, 128, 0.45);
+  border-radius: 20px;
+  padding: 5px 10px;
+}
+
+
+/* ==========================================
+   MATCH SCORE CARD
+========================================== */
+
+.dashboard-match-score-card {
+  padding: 26px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(68, 115, 180, 0.65);
+  border-radius: 16px;
+  background:
+    linear-gradient(
+      120deg,
+      rgba(9, 75, 125, 0.32),
+      rgba(83, 48, 155, 0.25)
+    ),
+    rgba(17, 39, 75, 0.82);
+}
+
+.dashboard-match-score-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 18px;
+}
+
+.dashboard-match-score-top h4 {
+  margin: 9px 0 0;
+  color: #eaf5ff;
+  font-size: 18px;
+}
+
+.dashboard-match-score-value {
+  flex-shrink: 0;
+  color: #66e6a4;
+  font-size: clamp(34px, 5vw, 48px);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.dashboard-match-score-track {
+  width: 100%;
+  height: 12px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: rgba(5, 16, 36, 0.8);
+}
+
+.dashboard-match-score-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #06b6d4, #16c784);
+  transition: width 0.5s ease;
+}
+
+.dashboard-match-score-explanation {
+  margin: 20px 0 12px;
+  color: #bdcfe7;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+
+/* ==========================================
+   MATCH COUNT SUMMARY
+========================================== */
+
+.dashboard-match-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.dashboard-match-summary-card {
+  padding: 23px;
+  border: 1px solid rgba(68, 115, 180, 0.55);
+  border-radius: 14px;
+  background: rgba(17, 39, 75, 0.72);
+}
+
+.dashboard-summary-number {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.summary-matched {
+  color: #4ade80;
+}
+
+.summary-partial {
+  color: #fbbf24;
+}
+
+.summary-missing {
+  color: #fb9292;
+}
+
+.dashboard-match-summary-card h4 {
+  margin: 0 0 9px;
+  color: #eaf5ff;
+  font-size: 15px;
+}
+
+.dashboard-match-summary-card p {
+  margin: 0;
+  color: #a9bad5;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+
+/* ==========================================
+   WORD REPORT DOWNLOAD CARD
+========================================== */
+
+.dashboard-report-card {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 22px;
+  padding: 26px;
+  margin-top: 20px;
+  border: 1px solid rgba(43, 153, 225, 0.5);
+  border-radius: 16px;
+  background:
+    linear-gradient(
+      115deg,
+      rgba(8, 83, 137, 0.26),
+      rgba(79, 48, 137, 0.2)
+    ),
+    rgba(17, 39, 75, 0.82);
+}
+
+.dashboard-report-icon {
+  width: 68px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(53, 179, 240, 0.55);
+  border-radius: 11px;
+  background: rgba(7, 111, 174, 0.2);
+  color: #64d3ff;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.dashboard-report-content {
+  min-width: 0;
+}
+
+.dashboard-report-content h4 {
+  margin: 8px 0;
+  color: #eaf5ff;
+  font-size: 19px;
+}
+
+.dashboard-report-content p {
+  margin: 0 0 10px;
+  color: #b9cbe4;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.dashboard-report-content small {
+  color: #91a9cc;
+  font-size: 11px;
+}
+
+.dashboard-report-action {
+  min-width: 205px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 9px;
+}
+
+.dashboard-download-button {
+  width: 100%;
+  padding: 13px 17px;
+  border: 0;
+  border-radius: 9px;
+  background: linear-gradient(105deg, #078fd8, #7044e8);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.dashboard-download-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.dashboard-download-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.dashboard-report-success {
+  color: #70e5a0;
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.dashboard-report-note {
+  margin: 12px 2px 0;
+  color: #91a9cc;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+
+/* ==========================================
+   RESUME ANALYSIS RESULTS
+========================================== */
+
+.dashboard-analysis-summary,
+.dashboard-analysis-card {
+  border: 1px solid rgba(68, 115, 180, 0.55);
+  border-radius: 14px;
+  background: rgba(17, 39, 75, 0.72);
+}
+
+.dashboard-analysis-summary {
+  padding: 24px;
+  margin-bottom: 18px;
+}
+
+.dashboard-analysis-summary h4,
+.dashboard-analysis-card h4 {
+  margin: 0 0 12px;
+  color: #eaf5ff;
+  font-size: 16px;
+}
+
+.dashboard-analysis-summary p {
+  margin: 0 0 22px;
+  color: #b9cbe4;
+  font-size: 14px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-analysis-summary p:last-child {
+  margin-bottom: 0;
+}
+
+.dashboard-analysis-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.dashboard-analysis-card {
+  padding: 22px;
+  min-width: 0;
+}
+
+.dashboard-analysis-card ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #b9cbe4;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.dashboard-analysis-card li + li {
+  margin-top: 8px;
+}
+
+.dashboard-analysis-empty {
+  margin: 0;
+  color: #91a9cc;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+
+/* ==========================================
+   ACCOUNT SECURITY
+========================================== */
+
+.dashboard-security {
+  margin-top: 35px;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.dashboard-security h3 {
+  margin: 0 0 8px;
+}
+
+.dashboard-security p {
+  margin: 0;
+  color: #a9bad5;
+  font-size: 13px;
+}
+
+.dashboard-security a {
+  color: #1bbcff;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.dashboard-footer {
+  padding: 22px;
+  border-top: 1px solid rgba(70, 130, 210, 0.25);
+  color: #91a9cc;
+  font-size: 12px;
+  text-align: center;
+}
+
+
+/* ==========================================
+   LOADING SCREEN
+========================================== */
+
+.dashboard-loading {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  background: #07142c;
+  color: #dceaff;
+  text-align: center;
+}
+
+.dashboard-loading p {
+  color: #a9bad5;
+}
+
+.dashboard-loading a {
+  color: #19baff;
+}
+
+.dashboard-loader {
+  width: 36px;
+  height: 36px;
+  border: 3px solid #2c456d;
+  border-top-color: #19baff;
+  border-radius: 50%;
+  animation: dashboard-spin 0.8s linear infinite;
+}
+
+@keyframes dashboard-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1100px) {
+
+  .dashboard-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-report-card {
+    grid-template-columns: 68px minmax(0, 1fr);
+  }
+
+  .dashboard-report-action {
+    grid-column: 2;
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+
+@media (max-width: 850px) {
+
+  .dashboard-match-summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 650px) {
+
+  .dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-nav {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .dashboard-content {
+    width: 92%;
+    padding: 35px 0;
+  }
+
+  .dashboard-profile-details {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-security {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-analysis-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-analysis-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-matching-panel {
+    padding: 20px;
+  }
+
+  .dashboard-match-score-card {
+    padding: 20px;
+  }
+
+  .dashboard-match-score-top {
+    align-items: flex-start;
+  }
+
+  .dashboard-match-button {
+    max-width: 100%;
+  }
+
+  .dashboard-report-card {
+    grid-template-columns: 1fr;
+    padding: 21px;
+  }
+
+  .dashboard-report-icon {
+    width: 60px;
+    height: 66px;
+  }
+
+  .dashboard-report-action {
+    grid-column: 1;
+    max-width: none;
+  }
+
+  .dashboard-download-button {
+    padding: 14px;
+  }
+}
+
+/* ==========================================
+   AI RESUME TAILORING
+========================================== */
+
+.dashboard-tailoring-panel {
+  border-color: rgba(28, 177, 235, 0.65);
+  background:
+    radial-gradient(circle at 95% 5%, rgba(112, 68, 232, 0.16), transparent 34%),
+    rgba(17, 39, 75, 0.82);
+}
+
+.dashboard-tailoring-panel .dashboard-section-heading h3 {
+  color: #f2f8ff;
+}
+
+.dashboard-tailoring-panel .dashboard-match-button {
+  max-width: 380px;
+}
+
+.dashboard-tailoring-results {
+  padding: 26px;
+  border: 1px solid rgba(43, 153, 225, 0.55);
+  border-radius: 18px;
+  background: rgba(12, 31, 62, 0.78);
+}
+
+.dashboard-tailoring-results .dashboard-analysis-summary,
+.dashboard-tailoring-results .dashboard-analysis-card {
+  background: rgba(17, 39, 75, 0.82);
+}
+
+.dashboard-tailoring-evidence {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border-left: 3px solid #19baff;
+  border-radius: 8px;
+  background: rgba(5, 20, 43, 0.62);
+  color: #b9cbe4;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-tailoring-evidence strong,
+.dashboard-tailoring-item strong {
+  color: #eaf5ff;
+}
+
+.dashboard-tailoring-evidence ul {
+  margin: 10px 0 12px;
+  padding-left: 20px;
+  line-height: 1.7;
+}
+
+.dashboard-tailoring-evidence p {
+  margin: 10px 0 0;
+  color: #b9cbe4;
+  line-height: 1.65;
+}
+
+.dashboard-tailoring-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.dashboard-tailoring-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 15px;
+  border: 1px solid rgba(68, 115, 180, 0.42);
+  border-radius: 10px;
+  background: rgba(5, 20, 43, 0.48);
+  overflow-wrap: anywhere;
+}
+
+.dashboard-tailoring-item p {
+  margin: 0;
+  color: #d6e5f8;
+  line-height: 1.7;
+}
+
+.dashboard-tailoring-item small {
+  color: #9fb6d6;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.dashboard-tailoring-category {
+  display: inline-block;
+  padding: 4px 9px;
+  border: 1px solid rgba(25, 186, 255, 0.35);
+  border-radius: 20px;
+  color: #73d7ff;
+  background: rgba(25, 186, 255, 0.08);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.dashboard-tailoring-experience {
+  margin-top: 18px;
+}
+
+.dashboard-tailoring-role + .dashboard-tailoring-role {
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(68, 115, 180, 0.4);
+}
+
+.dashboard-tailoring-role h5 {
+  margin: 0 0 14px;
+  color: #75d8ff;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-tailoring-role .dashboard-tailoring-item + .dashboard-tailoring-item {
+  margin-top: 12px;
+}
+
+.dashboard-tailoring-bottom-grid {
+  margin-top: 18px;
+}
+
+.dashboard-tailoring-results .dashboard-report-note {
+  margin-top: 20px;
+}
+
+@media (max-width: 650px) {
+  .dashboard-tailoring-results {
+    padding: 18px;
+  }
+
+  .dashboard-tailoring-panel .dashboard-match-button {
+    max-width: 100%;
+  }
+
+  .dashboard-tailoring-evidence,
+  .dashboard-tailoring-item {
+    padding: 13px;
+  }
+}
+
+
+
+/* Clear labels for evidence-backed skill cards */
+.dashboard-tailoring-skill-name,
+.dashboard-tailoring-skill-category,
+.dashboard-tailoring-skill-evidence {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  width: 100%;
+}
+
+.dashboard-tailoring-field-label {
+  color: #8faaca;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.dashboard-tailoring-skill-name strong {
+  font-size: 15px;
+}
+
+.dashboard-tailoring-skill-category .dashboard-tailoring-category {
+  margin: 0;
+}
+
+.dashboard-tailoring-skill-evidence small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+
+/* ==========================================
+   TAILORED RESUME APPROVAL AND DOWNLOAD
+========================================== */
+
+.dashboard-tailoring-decision {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid rgba(43, 153, 225, 0.55);
+  border-radius: 14px;
+  background: rgba(5, 20, 43, 0.58);
+}
+
+.dashboard-tailoring-decision h4 {
+  margin: 0 0 8px;
+  color: #eaf5ff;
+  font-size: 17px;
+}
+
+.dashboard-tailoring-decision p {
+  margin: 0;
+  color: #b9cbe4;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.dashboard-tailoring-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dashboard-tailoring-actions .dashboard-download-button,
+.dashboard-regenerate-button {
+  width: auto;
+  min-width: 220px;
+}
+
+.dashboard-regenerate-button {
+  padding: 13px 17px;
+  border: 1px solid #55749e;
+  border-radius: 9px;
+  background: rgba(20, 47, 86, 0.72);
+  color: #e5f3ff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.dashboard-regenerate-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  border-color: #19baff;
+}
+
+.dashboard-regenerate-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 650px) {
+  .dashboard-tailoring-actions {
+    flex-direction: column;
+  }
+
+  .dashboard-tailoring-actions .dashboard-download-button,
+  .dashboard-regenerate-button {
+    width: 100%;
+    min-width: 0;
+  }
+}

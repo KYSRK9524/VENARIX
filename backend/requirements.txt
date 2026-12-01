@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+sqlalchemy
+psycopg[binary]
+pydantic[email]
+alembic==1.20.1
+google-genai
+pwdlib[argon2]
+pyjwt
+pypdf
+legacy-doc
+python-multipart
+python-docx
+reportlab

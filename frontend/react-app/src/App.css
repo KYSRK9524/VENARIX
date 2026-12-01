@@ -1,0 +1,1108 @@
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+.navbar {
+  height: 78px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  color: white;
+  background: #2563eb;
+}
+
+.brand-highlight {
+  color: #2563eb;
+}
+
+.nav-links,
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a,
+.login-button {
+  color: #536078;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.nav-links a:hover,
+.login-button:hover {
+  color: #2563eb;
+}
+
+.login-button {
+  background: none;
+  border: none;
+}
+
+.primary-button {
+  padding: 12px 22px;
+  color: white;
+  background: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.primary-button:hover {
+  background: #1d4ed8;
+}
+
+.hero-section {
+  min-height: 590px;
+  padding: 75px 9%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 65px;
+  background: linear-gradient(120deg, #f4f8ff, #ffffff);
+}
+
+.announcement {
+  display: inline-block;
+  padding: 8px 14px;
+  color: #2563eb;
+  background: #e8f0ff;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hero-content h1 {
+  max-width: 600px;
+  margin: 24px 0 18px;
+  color: #17243b;
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+}
+
+.hero-content h1 span {
+  color: #2563eb;
+}
+
+.hero-description {
+  max-width: 520px;
+  color: #68758a;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.large-button {
+  padding: 15px 23px;
+}
+
+.secondary-button {
+  padding: 15px 22px;
+  color: #34435c;
+  background: white;
+  border: 1px solid #dce3ee;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.trust-text {
+  margin-top: 25px;
+  color: #8792a5;
+  font-size: 12px;
+}
+
+.resume-preview {
+  max-width: 410px;
+  width: 100%;
+  justify-self: center;
+  padding: 17px;
+  background: white;
+  border: 1px solid #e5eaf2;
+  border-radius: 15px;
+  box-shadow: 0 20px 55px rgba(29, 56, 100, 0.12);
+}
+
+.preview-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status {
+  padding: 5px 9px;
+  color: #15803d;
+  background: #dcfce7;
+  border-radius: 20px;
+}
+
+.resume-paper {
+  min-height: 350px;
+  padding: 28px;
+  border: 1px solid #e8edf5;
+}
+
+.resume-name {
+  font-size: 20px;
+  font-weight: 800;
+  color: #1e3150;
+}
+
+.resume-role {
+  margin-top: 5px;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.resume-line {
+  height: 2px;
+  margin: 15px 0;
+  background: #2563eb;
+}
+
+.resume-heading {
+  margin: 17px 0 9px;
+  color: #2563eb;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.resume-placeholder {
+  height: 6px;
+  margin: 7px 0;
+  background: #e9edf3;
+  border-radius: 5px;
+}
+
+.resume-placeholder.short {
+  width: 65%;
+}
+
+.skill-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.skill-tags span {
+  padding: 5px 8px;
+  color: #365c9a;
+  background: #edf4ff;
+  border-radius: 4px;
+  font-size: 9px;
+}
+
+.features-section {
+  padding: 75px 9%;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 40px;
+}
+
+.section-heading > span {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.section-heading h2 {
+  margin: 12px 0;
+  color: #17243b;
+  font-size: 30px;
+}
+
+.section-heading p {
+  color: #738096;
+  font-size: 14px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.feature-card {
+  padding: 28px;
+  border: 1px solid #e8edf5;
+  border-radius: 12px;
+}
+
+.feature-icon {
+  color: #2563eb;
+  font-size: 27px;
+}
+
+.feature-card h3 {
+  color: #1e3150;
+  font-size: 17px;
+}
+
+.feature-card p {
+  color: #738096;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.footer {
+  padding: 25px 9%;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  border-top: 1px solid #edf0f5;
+  color: #8490a3;
+  font-size: 12px;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero-section {
+    grid-template-columns: 1fr;
+    padding: 55px 7%;
+    gap: 40px;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    flex-direction: column;
+  }
+}
+
+/* ===================================
+   RESUMEAI - MIDNIGHT BLUE THEME
+   =================================== */
+
+.app {
+  background: #080f20;
+  color: #e8efff;
+}
+
+/* Navigation */
+.navbar {
+  background: rgba(10, 19, 39, 0.94);
+  border-bottom: 1px solid rgba(100, 145, 220, 0.18);
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+.brand {
+  color: #ffffff;
+}
+
+.brand-icon {
+  background: linear-gradient(135deg, #60a5fa, #2563eb, #173b91);
+  border: 1px solid #7db5ff;
+  box-shadow: 0 0 20px rgba(37, 99, 235, 0.4);
+}
+
+.brand-highlight {
+  color: #60a5fa;
+}
+
+.nav-links a,
+.login-button {
+  color: #c0cde3;
+}
+
+.nav-links a:hover,
+.login-button:hover {
+  color: #60a5fa;
+}
+
+/* Buttons */
+.primary-button {
+  color: white;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  border: 1px solid #60a5fa;
+  box-shadow: 0 5px 20px rgba(37, 99, 235, 0.3);
+}
+
+.primary-button:hover {
+  background: linear-gradient(135deg, #60a5fa, #2563eb);
+  transform: translateY(-2px);
+}
+
+.secondary-button {
+  color: #dce8ff;
+  background: rgba(30, 50, 85, 0.55);
+  border: 1px solid #425b85;
+}
+
+.secondary-button:hover {
+  background: rgba(45, 75, 125, 0.6);
+}
+
+/* Hero section */
+.hero-section {
+  background:
+    radial-gradient(ellipse at 75% 30%, rgba(37, 99, 235, 0.2), transparent 45%),
+    linear-gradient(135deg, #080f20, #101e3b 60%, #0a1429);
+}
+
+.hero-content h1 {
+  color: #f4f7ff;
+}
+
+.hero-content h1 span {
+  color: #60a5fa;
+}
+
+.hero-description {
+  color: #aabbd8;
+}
+
+.announcement {
+  color: #93c5fd;
+  background: rgba(37, 99, 235, 0.15);
+  border: 1px solid rgba(96, 165, 250, 0.3);
+}
+
+.trust-text {
+  color: #8297b9;
+}
+
+/* Resume preview card */
+.resume-preview {
+  background: linear-gradient(145deg, #172746, #0e1b33);
+  border: 1px solid #39537c;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.preview-top {
+  color: #e5edff;
+}
+
+/* Keep resume paper white for readability */
+.resume-paper {
+  background: #ffffff;
+  border: 1px solid #dce5f1;
+}
+
+.resume-name {
+  color: #1e3150;
+}
+
+.resume-role {
+  color: #64748b;
+}
+
+.resume-heading {
+  color: #2563eb;
+}
+
+/* Features */
+.features-section {
+  background: linear-gradient(180deg, #0a1429, #0e1b35);
+}
+
+.section-heading h2 {
+  color: #f4f7ff;
+}
+
+.section-heading p {
+  color: #aabbd8;
+}
+
+.section-heading > span {
+  color: #60a5fa;
+}
+
+.feature-card {
+  background: linear-gradient(145deg, #142542, #0e1a31);
+  border: 1px solid #2b4165;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card:hover {
+  background: linear-gradient(145deg, #1a3157, #122442);
+  border-color: #4d8de9;
+  box-shadow: 0 12px 35px rgba(37, 99, 235, 0.16);
+}
+
+.feature-card h3 {
+  color: #edf4ff;
+}
+
+.feature-card p {
+  color: #a8b9d5;
+}
+
+.feature-icon {
+  color: #60a5fa;
+  background: linear-gradient(135deg, #1e3a66, #142746);
+  border: 1px solid #41669d;
+}
+
+/* Footer */
+.footer {
+  color: #aabbd8;
+  background: #080f20;
+  border-top: 1px solid #263958;
+}
+
+/* Responsive improvements */
+@media (max-width: 850px) {
+  .hero-section {
+    background:
+      radial-gradient(ellipse at top right, rgba(37, 99, 235, 0.2), transparent 55%),
+      #080f20;
+  }
+}
+
+/* VENARIX AI Brand */
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.brand-name {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.brand-tagline {
+  color: #aabbd8;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.brand-highlight {
+  color: #a56bff;
+}
+/* ===================================
+   VENARIX AI - FUTURISTIC NETWORK
+   =================================== */
+
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      ellipse at 15% 85%,
+      rgba(0, 150, 255, 0.25),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 90% 75%,
+      rgba(120, 40, 255, 0.25),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 70% 10%,
+      rgba(0, 180, 255, 0.13),
+      transparent 40%
+    ),
+    #071329;
+}
+
+/* Network SVG layer */
+
+.hero-network {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.75;
+}
+
+.hero-network svg {
+  width: 100%;
+  height: 100%;
+}
+
+.network-lines path {
+  fill: none;
+  stroke: url(#networkGradient);
+  stroke-width: 1.5;
+  opacity: 0.65;
+  stroke-dasharray: 8 12;
+  animation: networkFlow 18s linear infinite;
+}
+
+.network-nodes circle {
+  fill: #00c8ff;
+  filter: drop-shadow(0 0 7px #00c8ff);
+  animation: nodeGlow 2.5s ease-in-out infinite alternate;
+}
+
+.network-nodes circle:nth-child(even) {
+  animation-delay: 1s;
+}
+
+@keyframes networkFlow {
+  to {
+    stroke-dashoffset: -200;
+  }
+}
+
+@keyframes nodeGlow {
+  from {
+    opacity: 0.35;
+  }
+
+  to {
+    opacity: 1;
+    r: 7;
+  }
+}
+
+/* Perspective digital grid */
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  bottom: -35%;
+  height: 65%;
+
+  background-image:
+    linear-gradient(rgba(0, 170, 255, 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 170, 255, 0.15) 1px, transparent 1px);
+
+  background-size: 65px 65px;
+  transform: perspective(450px) rotateX(62deg);
+  transform-origin: center top;
+  mask-image: linear-gradient(to bottom, black, transparent);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Glowing AI intelligence core */
+
+.ai-core {
+  position: absolute;
+  left: 25%;
+  bottom: -155px;
+  width: 190px;
+  height: 190px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.ai-core-ring {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+
+  border: 3px solid #00bfff;
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 20px rgba(0, 195, 255, 0.7),
+    0 0 60px rgba(0, 130, 255, 0.35),
+    inset 0 0 30px rgba(0, 195, 255, 0.25);
+
+  animation: corePulse 3s ease-in-out infinite;
+}
+
+.ai-core-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.ai-core-center span {
+  color: #8ceaff;
+  font-size: 52px;
+  font-weight: 800;
+  text-shadow: 0 0 20px #00bfff;
+}
+
+.ai-core-center small {
+  color: #a8dfff;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+@keyframes corePulse {
+  0%, 100% {
+    box-shadow:
+      0 0 20px rgba(0, 195, 255, 0.5),
+      0 0 50px rgba(0, 130, 255, 0.25);
+  }
+
+  50% {
+    box-shadow:
+      0 0 35px rgba(0, 195, 255, 0.9),
+      0 0 85px rgba(130, 40, 255, 0.45);
+  }
+}
+
+/* Keep actual homepage content above decoration */
+
+.hero-content,
+.resume-preview {
+  position: relative;
+  z-index: 2;
+}
+
+/* Mobile positioning */
+
+@media (max-width: 850px) {
+  .ai-core {
+    left: 55%;
+    bottom: -150px;
+    transform: translateX(-50%);
+  }
+
+  .hero-network {
+    opacity: 0.45;
+  }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .network-lines path,
+  .network-nodes circle,
+  .ai-core-ring {
+    animation: none;
+  }
+}
+
+/* =========================================
+   VENARIX AI - FINAL HERO LAYOUT CORRECTION
+   ========================================= */
+
+.hero-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  grid-template-areas: "content preview";
+
+  align-items: center;
+  gap: 55px;
+
+  min-height: 720px;
+  padding: 85px 8%;
+
+  background:
+    radial-gradient(ellipse at 18% 75%, rgba(0, 160, 255, 0.22), transparent 42%),
+    radial-gradient(ellipse at 85% 70%, rgba(130, 45, 255, 0.20), transparent 42%),
+    #071329;
+}
+
+/* One background layer for all decorations */
+
+.hero-visual-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Background network */
+
+.hero-network {
+  position: absolute;
+  inset: 0;
+  opacity: 0.6;
+}
+
+.hero-network svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.network-lines path {
+  fill: none;
+  stroke: url(#networkGradient);
+  stroke-width: 1.5;
+  stroke-dasharray: 8 12;
+  animation: networkFlow 18s linear infinite;
+}
+
+.network-nodes circle {
+  fill: #00dfff;
+  filter: drop-shadow(0 0 8px #00dfff);
+  animation: nodeGlow 2.5s ease-in-out infinite alternate;
+}
+
+/* Assign only the two real content elements to the grid */
+
+.hero-content {
+  grid-area: content;
+  position: relative;
+  z-index: 3;
+
+  width: 100%;
+  max-width: 650px;
+  min-width: 0;
+  justify-self: start;
+}
+
+.resume-preview {
+  grid-area: preview;
+  position: relative;
+  z-index: 3;
+
+  width: 100%;
+  max-width: 470px;
+  justify-self: end;
+}
+
+/* Brain position: background decoration, not a grid item */
+
+.ai-brain-visual {
+  position: absolute;
+  left: 22%;
+  bottom: -95px;
+  top: auto;
+
+  width: 270px;
+  height: 260px;
+
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.88;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brain-aura {
+  position: absolute;
+  width: 85%;
+  height: 85%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(0, 195, 255, 0.3),
+    rgba(100, 50, 255, 0.16),
+    transparent 70%
+  );
+  filter: blur(28px);
+  animation: brainAuraPulse 3s ease-in-out infinite;
+}
+
+.brain-svg {
+  position: relative;
+  z-index: 2;
+  width: 90%;
+  height: auto;
+  overflow: visible;
+  animation: brainFloat 5s ease-in-out infinite;
+  filter: drop-shadow(0 0 12px rgba(0, 210, 255, 0.7));
+}
+
+.brain-outline {
+  fill: url(#brainFill) !important;
+  stroke: url(#brainGradient) !important;
+  stroke-width: 2.7;
+  stroke-linejoin: round;
+}
+
+.brain-folds {
+  fill: none !important;
+  stroke: #65cfff;
+  stroke-width: 2;
+  stroke-linecap: round;
+  opacity: 0.9;
+}
+
+.brain-circuit {
+  fill: none !important;
+  stroke: #00e5ff;
+  stroke-width: 2;
+  stroke-dasharray: 5 5;
+  animation: brainDataFlow 5s linear infinite;
+}
+
+.brain-nodes circle {
+  fill: #a5f3ff;
+  filter: drop-shadow(0 0 6px #00dfff);
+  animation: brainNodePulse 2s ease-in-out infinite alternate;
+}
+
+.brain-orbit {
+  position: absolute;
+  z-index: 1;
+  border: 1px solid rgba(0, 205, 255, 0.65);
+  border-radius: 50%;
+}
+
+.brain-orbit-one {
+  width: 115%;
+  height: 38%;
+  animation: brainOrbitOne 12s linear infinite;
+}
+
+.brain-orbit-two {
+  width: 105%;
+  height: 48%;
+  border-color: rgba(165, 85, 255, 0.65);
+  animation: brainOrbitTwo 15s linear infinite;
+}
+
+.brain-caption {
+  position: absolute;
+  bottom: -5px;
+  z-index: 3;
+
+  color: #a9ddff;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brain-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #00e5ff;
+  box-shadow: 0 0 12px #00e5ff;
+}
+
+/* Animation definitions */
+
+@keyframes networkFlow {
+  to { stroke-dashoffset: -200; }
+}
+
+@keyframes nodeGlow {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+@keyframes brainFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes brainAuraPulse {
+  0%, 100% { opacity: 0.45; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.12); }
+}
+
+@keyframes brainDataFlow {
+  to { stroke-dashoffset: -50; }
+}
+
+@keyframes brainNodePulse {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+@keyframes brainOrbitOne {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes brainOrbitTwo {
+  to { transform: rotate(-360deg); }
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 900px) {
+  .hero-section {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "content"
+      "preview";
+
+    min-height: auto;
+    gap: 45px;
+    padding: 65px 7%;
+  }
+
+  .hero-content,
+  .resume-preview {
+    width: 100%;
+    max-width: 600px;
+    justify-self: center;
+  }
+
+  .ai-brain-visual {
+    width: 200px;
+    height: 190px;
+    left: 50%;
+    bottom: 35%;
+    transform: translateX(-50%);
+    opacity: 0.3;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .network-lines path,
+  .network-nodes circle,
+  .brain-aura,
+  .brain-svg,
+  .brain-circuit,
+  .brain-nodes circle,
+  .brain-orbit {
+    animation: none !important;
+  }
+}
+
+/* ==========================================
+   VENARIX AI - FINAL POSITIONING ADJUSTMENTS
+   ========================================== */
+
+/* Move hero content and resume preview upward */
+.hero-content,
+.resume-preview {
+  transform: translateY(-90px);
+}
+
+/* Keep background effects contained */
+.hero-visual-layer {
+  overflow: visible;
+}
+
+/* Position complete brain illustration inside hero */
+.ai-brain-visual {
+  position: absolute;
+  left: 22%;
+  bottom: 25px;
+  top: auto;
+
+  width: 290px;
+  height: 280px;
+
+  overflow: visible;
+  z-index: 1;
+}
+
+/* Center orbit rings around the brain */
+.brain-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  transform-origin: center;
+  pointer-events: none;
+}
+
+.brain-orbit-one {
+  width: 125%;
+  height: 48%;
+
+  transform: translate(-50%, -50%) rotate(-22deg);
+
+  border: 2px solid rgba(0, 210, 255, 0.7);
+  box-shadow: 0 0 12px rgba(0, 210, 255, 0.2);
+
+  animation: orbitOneFixed 14s linear infinite;
+}
+
+.brain-orbit-two {
+  width: 115%;
+  height: 60%;
+
+  transform: translate(-50%, -50%) rotate(35deg);
+
+  border: 1.5px solid rgba(168, 85, 247, 0.75);
+  box-shadow: 0 0 12px rgba(168, 85, 247, 0.2);
+
+  animation: orbitTwoFixed 18s linear infinite;
+}
+
+/* Preserve centering while rotating */
+@keyframes orbitOneFixed {
+  from {
+    transform: translate(-50%, -50%) rotate(-22deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(338deg);
+  }
+}
+
+@keyframes orbitTwoFixed {
+  from {
+    transform: translate(-50%, -50%) rotate(35deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(395deg);
+  }
+}
+
+/* Keep the brain inside the section on smaller screens */
+@media (max-width: 900px) {
+  .hero-content,
+  .resume-preview {
+    transform: translateY(-30px);
+  }
+
+  .ai-brain-visual {
+    width: 210px;
+    height: 210px;
+    left: 50%;
+    bottom: 15px;
+    top: auto;
+    transform: translateX(-50%);
+    opacity: 0.35;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .brain-orbit-one,
+  .brain-orbit-two {
+    animation: none;
+  }
+}
